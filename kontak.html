@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | Gerobak Pemilah Sampah</title>
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/kontak.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">♻️</span>
+          <span class="logo-text">Gerobak Pemilah Sampah</span>
+        </a>
+      </div>
+      <div class="navbar-toggle" id="navbarToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="navbar-menu" id="navbarMenu">
+        <li class="navbar-item">
+          <a href="index.html" class="navbar-link">Beranda</a>
+        </li>
+        <li class="navbar-item">
+          <a href="fitur-utama.html" class="navbar-link">Fitur Utama</a>
+        </li>
+        <li class="navbar-item">
+          <a href="cara-kerja.html" class="navbar-link">Cara Kerja</a>
+        </li>
+        <li class="navbar-item">
+          <a href="toko.html" class="navbar-link">Toko</a>
+        </li>
+        <li class="navbar-item">
+          <a href="kontak.html" class="navbar-link active">Kontak</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="header-content">
+      <h1>Hubungi Kami</h1>
+      <p>Kami siap membantu Anda dengan pertanyaan apapun</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper">
+          <h2>Kirim Pesan Kami</h2>
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Nomor Telepon</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subjek</label>
+              <select id="subject" name="subject" required>
+                <option value="">Pilih subjek</option>
+                <option value="pertanyaan">Pertanyaan Umum</option>
+                <option value="pemesanan">Pemesanan Produk</option>
+                <option value="dukungan">Dukungan Teknis</option>
+                <option value="kerjasama">Peluang Kerjasama</option>
+                <option value="keluhan">Keluhan/Laporan</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info-wrapper">
+          <div class="contact-info-box">
+            <h2>Informasi Kontak</h2>
+            
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div class="info-content">
+                <h3>Alamat</h3>
+                <p>Jl. Inovasi Teknologi No. 123<br>Jakarta Selatan, Indonesia 12345</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div class="info-content">
+                <h3>Telepon</h3>
+                <p>+62 812 3456 7890</p>
+                <p>+62 21 5555 1234</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div class="info-content">
+                <h3>Email</h3>
+                <p>info@gerobak.com</p>
+                <p>support@gerobak.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div class="info-content">
+                <h3>Jam Operasional</h3>
+                <p>Senin - Jumat: 08:00 - 17:00</p>
+                <p>Sabtu: 08:00 - 14:00</p>
+                <p>Minggu: Tutup</p>
+              </div>
+            </div>
+
+            <div class="social-media">
+              <h3>Ikuti Kami</h3>
+              <div class="social-links">
+                <a href="#" class="social-icon">f</a>
+                <a href="#" class="social-icon">𝕏</a>
+                <a href="#" class="social-icon">📷</a>
+                <a href="#" class="social-icon">in</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322744!2d106.7942154!3d-6.275462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b5d%3A0x100c00ff4de47290!2sJakarta%20Selatan!5e0!3m2!1sid!2sid!4v1702834534325" 
+              width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+      
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Bagaimana cara memesan layanan?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-content">
+            <p>Anda dapat memesan layanan kami melalui aplikasi mobile, website, atau menghubungi langsung tim customer service kami. Proses pendaftaran sangat mudah dan hanya membutuhkan data dasar Anda.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Apakah ada biaya tambahan?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-content">
+            <p>Biaya layanan kami sudah termasuk dalam paket yang Anda pilih. Tidak ada biaya tersembunyi. Hanya ada biaya tambahan jika Anda melakukan upgrade paket atau membeli aksesori tambahan.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Berapa lama kontrak?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-content">
+            <p>Anda dapat memilih paket bulanan, 3 bulan, 6 bulan, atau 12 bulan. Tidak ada kontrak jangka panjang yang mengikat. Anda bebas membatalkan kapan saja dengan pemberitahuan 2 minggu sebelumnya.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Bagaimana dengan layanan purna jual?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-content">
+            <p>Kami menyediakan garansi untuk semua perangkat keras selama 1 tahun. Layanan purna jual termasuk perbaikan gratis, penggantian komponen, dan update software berkala.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Apakah sistem kami kompatibel dengan wilayah saya?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-content">
+            <p>Kami sudah beroperasi di lebih dari 100 lokasi di Indonesia. Untuk mengetahui apakah layanan kami tersedia di wilayah Anda, silakan hubungi tim kami atau cek di aplikasi mobile.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Bagaimana cara mendapatkan reward?</h3>
+            <span class="faq-toggle">+</span>
+          </div>
+          <div class="faq-content">
+            <p>Setiap kali Anda menggunakan layanan pemilahan sampah, Anda akan mendapatkan poin. Poin dapat ditukar dengan voucher belanja, produk ramah lingkungan, atau donasi ke organisasi lingkungan pilihan Anda.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team-section">
+    <div class="container">
+      <h2 class="section-title">Tim Kami</h2>
+      
+      <div class="team-grid">
+        <div class="team-member">
+          <div class="member-image">👨‍💼</div>
+          <h3>Budi Santoso</h3>
+          <p class="member-role">CEO & Founder</p>
+          <p class="member-bio">Visioner dengan 15 tahun pengalaman di industri teknologi dan lingkungan.</p>
+        </div>
+
+        <div class="team-member">
+          <div class="member-image">👩‍💻</div>
+          <h3>Siti Nurhaliza</h3>
+          <p class="member-role">CTO & Lead Developer</p>
+          <p class="member-bio">Expert dalam AI dan IoT dengan track record implementasi sistem cerdas.</p>
+        </div>
+
+        <div class="team-member">
+          <div class="member-image">👨‍🔬</div>
+          <h3>Andi Wijaya</h3>
+          <p class="member-role">Head of Operations</p>
+          <p class="member-bio">Profesional berpengalaman dalam manajemen operasional dan supply chain.</p>
+        </div>
+
+        <div class="team-member">
+          <div class="member-image">👩‍💼</div>
+          <h3>Dewi Lestari</h3>
+          <p class="member-role">Customer Success Manager</p>
+          <p class="member-bio">Dedicated untuk memberikan pengalaman terbaik bagi setiap pelanggan kami.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="cta-content">
+      <h2>Sudah Siap untuk Perubahan?</h2>
+      <p>Hubungi kami hari ini untuk konsultasi gratis dan demo produk</p>
+      <a href="toko.html" class="btn btn-large">Lihat Paket Kami</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Gerobak Pemilah Sampah</h4>
+        <p>Solusi inovatif untuk pemilahan sampah yang lebih baik</p>
+      </div>
+      <div class="footer-section">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="fitur-utama.html">Fitur Utama</a></li>
+          <li><a href="cara-kerja.html">Cara Kerja</a></li>
+          <li><a href="toko.html">Toko</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Kontak</h4>
+        <p>Email: info@gerobak.com</p>
+        <p>Telepon: +62 812 3456 7890</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Gerobak Pemilah Sampah. Semua Hak Dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

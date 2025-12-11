@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko | Gerobak Pemilah Sampah</title>
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/toko.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">♻️</span>
+          <span class="logo-text">Gerobak Pemilah Sampah</span>
+        </a>
+      </div>
+      <div class="navbar-toggle" id="navbarToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="navbar-menu" id="navbarMenu">
+        <li class="navbar-item">
+          <a href="index.html" class="navbar-link">Beranda</a>
+        </li>
+        <li class="navbar-item">
+          <a href="fitur-utama.html" class="navbar-link">Fitur Utama</a>
+        </li>
+        <li class="navbar-item">
+          <a href="cara-kerja.html" class="navbar-link">Cara Kerja</a>
+        </li>
+        <li class="navbar-item">
+          <a href="toko.html" class="navbar-link active">Toko</a>
+        </li>
+        <li class="navbar-item">
+          <a href="kontak.html" class="navbar-link">Kontak</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="header-content">
+      <h1>Toko Pupuk</h1>
+      <p>Pupuk berkualitas tinggi dari proses kompos gerobak kami</p>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products-section">
+    <div class="container">
+      <h2 class="section-title">Produk Pupuk Kami</h2>
+      
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="organik">Organik</button>
+        <button class="filter-btn" data-filter="compound">Komposit</button>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1: Kompos Organik Premium -->
+        <div class="product-card" data-category="organik">
+          <div class="product-image">
+            <span class="product-icon">🌱</span>
+            <span class="product-badge">Organik 100%</span>
+          </div>
+          <div class="product-info">
+            <h3>Kompos Organik Premium</h3>
+            <p class="product-description">Hasil fermentasi sampah organik premium</p>
+            <div class="product-features">
+              <ul>
+                <li>✓ 100% bahan organik alami</li>
+                <li>✓ Tinggi nutrisi N, P, K</li>
+                <li>✓ Tanpa bahan kimia berbahaya</li>
+                <li>✓ Kemasan biodegradable 10kg</li>
+              </ul>
+            </div>
+            <div class="product-price">
+              <span class="price">Rp 45.000</span>
+              <span class="period">/ per sak</span>
+            </div>
+            <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Kompos%20Organik%20Premium" class="btn btn-primary" target="_blank">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Product 2: Pupuk Cair Organik -->
+        <div class="product-card featured" data-category="organik">
+          <div class="product-image">
+            <span class="product-icon">💧</span>
+            <span class="product-badge featured-badge">Terlaris</span>
+          </div>
+          <div class="product-info">
+            <h3>Pupuk Cair Organik</h3>
+            <p class="product-description">Nutrisi lengkap untuk semua jenis tanaman</p>
+            <div class="product-features">
+              <ul>
+                <li>✓ Cepat diserap tanaman</li>
+                <li>✓ Tinggi unsur mikro & makro</li>
+                <li>✓ Aman untuk sayuran & buah</li>
+                <li>✓ Botol 1L dengan sprayer</li>
+              </ul>
+            </div>
+            <div class="product-price">
+              <span class="price">Rp 35.000</span>
+              <span class="period">/ per botol</span>
+            </div>
+            <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Pupuk%20Cair%20Organik" class="btn btn-primary" target="_blank">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Product 3: Granul Kompos Bio -->
+        <div class="product-card" data-category="organik">
+          <div class="product-image">
+            <span class="product-icon">⚪</span>
+            <span class="product-badge">Bio-Aktif</span>
+          </div>
+          <div class="product-info">
+            <h3>Granul Kompos Bio-Aktif</h3>
+            <p class="product-description">Kompos dalam bentuk granul siap pakai</p>
+            <div class="product-features">
+              <ul>
+                <li>✓ Bentuk granul praktis & rapi</li>
+                <li>✓ Kaya bakteri decomposer</li>
+                <li>✓ Meningkatkan kesuburan tanah</li>
+                <li>✓ Kemasan 5kg siap aplikasi</li>
+              </ul>
+            </div>
+            <div class="product-price">
+              <span class="price">Rp 55.000</span>
+              <span class="period">/ per kemasan</span>
+            </div>
+            <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Granul%20Kompos%20Bio-Aktif" class="btn btn-primary" target="_blank">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Product 4: Pupuk Komposit Lengkap -->
+        <div class="product-card" data-category="compound">
+          <div class="product-image">
+            <span class="product-icon">🌾</span>
+            <span class="product-badge">Komposit</span>
+          </div>
+          <div class="product-info">
+            <h3>Pupuk Komposit Lengkap NPK</h3>
+            <p class="product-description">Campuran kompos + suplemen nutrisi lengkap</p>
+            <div class="product-features">
+              <ul>
+                <li>✓ NPK seimbang 10:10:10</li>
+                <li>✓ Hasil panen lebih maksimal</li>
+                <li>✓ Cocok semua tanaman produktif</li>
+                <li>✓ Sak 10kg siap gunakan</li>
+              </ul>
+            </div>
+            <div class="product-price">
+              <span class="price">Rp 52.000</span>
+              <span class="period">/ per sak</span>
+            </div>
+            <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Pupuk%20Komposit%20Lengkap%20NPK" class="btn btn-primary" target="_blank">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Product 5: Pupuk Spesialis Buah -->
+        <div class="product-card" data-category="compound">
+          <div class="product-image">
+            <span class="product-icon">🍎</span>
+            <span class="product-badge">Spesialis</span>
+          </div>
+          <div class="product-info">
+            <h3>Pupuk Spesialis Buah & Bunga</h3>
+            <p class="product-description">Formula khusus untuk pohon buah-buahan</p>
+            <div class="product-features">
+              <ul>
+                <li>✓ Tinggi kalium untuk buah berkualitas</li>
+                <li>✓ Meningkatkan rasa & aroma</li>
+                <li>✓ Cocok mangga, jeruk, markisa</li>
+                <li>✓ Kemasan 10kg NPK 8:12:16</li>
+              </ul>
+            </div>
+            <div class="product-price">
+              <span class="price">Rp 58.000</span>
+              <span class="period">/ per sak</span>
+            </div>
+            <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Pupuk%20Spesialis%20Buah%20dan%20Bunga" class="btn btn-primary" target="_blank">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Product 6: Pupuk Spesialis Sayuran -->
+        <div class="product-card" data-category="compound">
+          <div class="product-image">
+            <span class="product-icon">🥬</span>
+            <span class="product-badge">Spesialis</span>
+          </div>
+          <div class="product-info">
+            <h3>Pupuk Spesialis Sayuran</h3>
+            <p class="product-description">Nutrisi optimal untuk tanaman sayuran</p>
+            <div class="product-features">
+              <ul>
+                <li>✓ Tinggi nitrogen untuk pertumbuhan</li>
+                <li>✓ Sayuran hijau lebih subur</li>
+                <li>✓ Cocok kubis, kangkung, sawi</li>
+                <li>✓ Sak 10kg NPK 15:10:10</li>
+              </ul>
+            </div>
+            <div class="product-price">
+              <span class="price">Rp 48.000</span>
+              <span class="period">/ per sak</span>
+            </div>
+            <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Pupuk%20Spesialis%20Sayuran" class="btn btn-primary" target="_blank">Beli Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bundle Section -->
+  <section class="bundle-section">
+    <div class="container">
+      <h2 class="section-title">Paket Bundle Hemat</h2>
+      
+      <div class="bundle-grid">
+        <div class="bundle-card">
+          <h3>Paket Rumah Tangga</h3>
+          <p class="bundle-description">Ideal untuk berkebun di rumah</p>
+          <div class="bundle-items">
+            <p>✓ 1x Kompos Organik (10kg)</p>
+            <p>✓ 1x Pupuk Cair Organik (1L)</p>
+            <p>✓ 1x Granul Kompos Bio (5kg)</p>
+          </div>
+          <div class="bundle-price">
+            <span class="old-price">Rp 135.000</span>
+            <span class="new-price">Rp 99.000</span>
+            <span class="save">Hemat Rp 36.000!</span>
+          </div>
+          <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Paket%20Rumah%20Tangga" class="btn btn-primary" target="_blank">Beli Sekarang</a>
+        </div>
+
+        <div class="bundle-card">
+          <h3>Paket Petani Organik</h3>
+          <p class="bundle-description">Lengkap untuk kebun yang lebih besar</p>
+          <div class="bundle-items">
+            <p>✓ 3x Kompos Organik (10kg)</p>
+            <p>✓ 2x Pupuk Komposit NPK (10kg)</p>
+            <p>✓ 2x Pupuk Cair Organik (1L)</p>
+            <p>✓ 1x Granul Kompos Bio (5kg)</p>
+          </div>
+          <div class="bundle-price">
+            <span class="old-price">Rp 478.000</span>
+            <span class="new-price">Rp 349.000</span>
+            <span class="save">Hemat Rp 129.000!</span>
+          </div>
+          <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Paket%20Petani%20Organik" class="btn btn-primary" target="_blank">Beli Sekarang</a>
+        </div>
+
+        <div class="bundle-card featured-bundle">
+          <h3>Paket Pertanian Komersial</h3>
+          <p class="bundle-description">Untuk pertanian skala medium-besar</p>
+          <div class="bundle-items">
+            <p>✓ 10x Kompos Organik (10kg)</p>
+            <p>✓ 5x Pupuk Komposit NPK (10kg)</p>
+            <p>✓ 5x Pupuk Spesialis Buah (10kg)</p>
+            <p>✓ 5x Pupuk Spesialis Sayuran (10kg)</p>
+            <p>✓ 3x Pupuk Cair Organik (1L)</p>
+            <p>✓ Konsultasi gratis pemupukan</p>
+          </div>
+          <div class="bundle-price">
+            <span class="old-price">Rp 1.645.000</span>
+            <span class="new-price">Rp 1.099.000</span>
+            <span class="save">Hemat Rp 546.000!</span>
+          </div>
+          <a href="https://wa.me/6285782338277?text=Saya%20ingin%20membeli%20Paket%20Pertanian%20Komersial" class="btn btn-primary" target="_blank">Hubungi Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-section">
+    <div class="container">
+      <h2 class="section-title">Mengapa Memilih Pupuk Kami?</h2>
+      
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-icon">♻️</div>
+          <h3>100% Organik & Alami</h3>
+          <p>Dari proses kompos alami sampah organik tanpa bahan kimia berbahaya</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🌱</div>
+          <h3>Nutrisi Lengkap</h3>
+          <p>Kaya N, P, K dan mikro nutrisi untuk pertumbuhan optimal tanaman</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🥬</div>
+          <h3>Hasil Panen Lebih Baik</h3>
+          <p>Meningkatkan produktivitas dan kualitas hasil pertanian Anda</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">💚</div>
+          <h3>Ramah Lingkungan</h3>
+          <p>Mendukung pertanian berkelanjutan dan mengurangi limbah organik</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">💰</div>
+          <h3>Harga Kompetitif</h3>
+          <p>Pupuk berkualitas dengan harga terjangkau untuk semua kalangan</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">✅</div>
+          <h3>Tersertifikasi</h3>
+          <p>Produk teruji dan terpercaya untuk pertanian modern</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="cta-content">
+      <h2>Siap Menggunakan Pupuk Berkualitas?</h2>
+      <p>Pesan sekarang dan dapatkan pengiriman gratis untuk pembelian minimal 3 sak</p>
+      <a href="kontak.html" class="btn btn-large">Hubungi Kami untuk Pemesanan</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Gerobak Pemilah Sampah</h4>
+        <p>Solusi inovatif untuk pemilahan sampah yang lebih baik</p>
+      </div>
+      <div class="footer-section">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="fitur-utama.html">Fitur Utama</a></li>
+          <li><a href="cara-kerja.html">Cara Kerja</a></li>
+          <li><a href="toko.html">Toko</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Kontak</h4>
+        <p>Email: info@gerobak.com</p>
+        <p>Telepon: +62 812 3456 7890</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Gerobak Pemilah Sampah. Semua Hak Dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
